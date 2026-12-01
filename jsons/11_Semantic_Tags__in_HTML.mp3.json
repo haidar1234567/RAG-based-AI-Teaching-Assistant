@@ -1,0 +1,1846 @@
+{
+  "chunks": [
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 0.0,
+      "end": 3.6,
+      "text": " What's up guys! We've come to the SIGMA web development course."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 3.6,
+      "end": 5.68,
+      "text": " We've completed 10 videos."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 5.68,
+      "end": 8.32,
+      "text": " So, we've become a part of the consistency of all of them."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 8.32,
+      "end": 11.0,
+      "text": " Today's video we'll see about the semantic tax."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 11.0,
+      "end": 12.92,
+      "text": " Because there are many important things for SEO."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 12.92,
+      "end": 15.52,
+      "text": " And to understand the structure of the overall website,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 15.52,
+      "end": 18.44,
+      "text": " the search engines are very happy to see this structure."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 18.44,
+      "end": 22.72,
+      "text": " That is, if you use the overall SEO website,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 22.72,
+      "end": 26.16,
+      "text": " what are the effects of this text?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 26.16,
+      "end": 28.2,
+      "text": " What's the benefit of this video?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 28.2,
+      "end": 31.119999999999997,
+      "text": " Let's go to the video screen and let's roll the intro."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 40.32,
+      "end": 43.519999999999996,
+      "text": " So, before the semantic tax, I want to tell you why."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 43.519999999999996,
+      "end": 47.120000000000005,
+      "text": " You can see that I've made a video called the video 11."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 47.120000000000005,
+      "end": 50.44,
+      "text": " And here I've set a video in the polluplete template."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 50.44,
+      "end": 55.72,
+      "text": " I've set a title, set an image and I'm going to preview it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 55.76,
+      "end": 59.76,
+      "text": " So, this is the image. Let me explain how you'll explain the semantic tax."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 59.76,
+      "end": 63.12,
+      "text": " The semantic tax browsers and web crawlers"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 63.12,
+      "end": 65.96,
+      "text": " which you want to understand properly from your website,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 65.96,
+      "end": 72.12,
+      "text": " tell us what your website content is and what kind of stack you have."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 72.12,
+      "end": 76.2,
+      "text": " If you don't use semantic tax in HTML,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 76.2,
+      "end": 77.96000000000001,
+      "text": " your work will be done."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 77.96000000000001,
+      "end": 81.8,
+      "text": " If you don't use semantic tax,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 81.8,
+      "end": 84.24,
+      "text": " you'll see that your website is not good."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 84.24,
+      "end": 85.92,
+      "text": " You can do a good designing."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 85.92,
+      "end": 91.03999999999999,
+      "text": " But, we want to understand how the search engines are being used,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 91.03999999999999,
+      "end": 95.64,
+      "text": " about our website and if we'll understand them,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 95.64,
+      "end": 100.8,
+      "text": " we'll understand them and we'll rank them on Google,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 100.8,
+      "end": 102.8,
+      "text": " on the respective search engines."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 102.8,
+      "end": 105.88,
+      "text": " And we want the crawlers to understand our website."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 105.88,
+      "end": 109.88,
+      "text": " And we want to understand all our websites properly."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 109.88,
+      "end": 115.28,
+      "text": " So, some special tags like header, nav, main, article, figure,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 115.28,
+      "end": 118.28,
+      "text": " all these special tags are made in HTML"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 118.28,
+      "end": 121.47999999999999,
+      "text": " which help you to structure the website."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 121.47999999999999,
+      "end": 123.0,
+      "text": " If you have anything in header,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 123.0,
+      "end": 125.64,
+      "text": " then I know that it's header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 125.64,
+      "end": 127.47999999999999,
+      "text": " If you have something in footer, then I'll understand."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 127.47999999999999,
+      "end": 130.88,
+      "text": " From here, the website end of the footer has started."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 130.88,
+      "end": 132.88,
+      "text": " It could have been a footer, but not a semantic."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 132.88,
+      "end": 137.4,
+      "text": " If I'm using semantic tax, then I'll use footer tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 137.4,
+      "end": 140.8,
+      "text": " Along with that, I'll make navigation again"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 140.8,
+      "end": 142.8,
+      "text": " in the span tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 142.8,
+      "end": 145.8,
+      "text": " I'll make navigation again in the span tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 145.8,
+      "end": 148.4,
+      "text": " I'll make navigation again in the nav tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 148.4,
+      "end": 151.8,
+      "text": " So, the differences are very good."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 151.8,
+      "end": 155.6,
+      "text": " Let's understand the search engines, what's the website about."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 155.6,
+      "end": 160.0,
+      "text": " So, I'll show you some semantic tags here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 160.0,
+      "end": 162.6,
+      "text": " And I hope you understood what's the semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 162.6,
+      "end": 165.20000000000002,
+      "text": " Now, there are download folders like computer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 165.2,
+      "end": 168.39999999999998,
+      "text": " You'll get a lot of download folders like this."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 168.39999999999998,
+      "end": 170.39999999999998,
+      "text": " All the files are there."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 170.39999999999998,
+      "end": 174.79999999999998,
+      "text": " Your computer's 90% of the files are downloaded in the download folder."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 174.79999999999998,
+      "end": 176.2,
+      "text": " But we shouldn't do that."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 176.2,
+      "end": 183.39999999999998,
+      "text": " Some people go to the side to see the files in the windows folder."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 183.39999999999998,
+      "end": 187.39999999999998,
+      "text": " Some people keep the system 32 and the files in."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 187.39999999999998,
+      "end": 192.0,
+      "text": " So, if you give the files the full computer's file in the folder,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 192.0,
+      "end": 194.2,
+      "text": " then it's definitely not arranged in one way."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 194.2,
+      "end": 196.39999999999998,
+      "text": " But if you arrange the folders,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 196.39999999999998,
+      "end": 199.39999999999998,
+      "text": " then it's a folder in which the files are in."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 199.39999999999998,
+      "end": 202.39999999999998,
+      "text": " If you want to keep a secret file in the folder,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 202.39999999999998,
+      "end": 204.39999999999998,
+      "text": " then put a secret file in."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 204.39999999999998,
+      "end": 206.79999999999998,
+      "text": " If you want to keep a folder in the open disk,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 206.79999999999998,
+      "end": 209.79999999999998,
+      "text": " then it can be arranged in the file."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 209.79999999999998,
+      "end": 212.79999999999998,
+      "text": " So, you'll get a change in the image."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 212.79999999999998,
+      "end": 214.79999999999998,
+      "text": " You've arranged the video."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 214.79999999999998,
+      "end": 217.79999999999998,
+      "text": " And you've arranged the ebook."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 217.79999999999998,
+      "end": 220.0,
+      "text": " So, whenever you go to find it, you'll get it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 220.0,
+      "end": 222.79999999999998,
+      "text": " So, you'll get a lot better understanding of it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " The folder structure instead of..."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 225.0,
+      "end": 228.0,
+      "text": " Now, if you're using your files, then it's all out the computer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 228.0,
+      "end": 231.60000000000002,
+      "text": " If you're using your files, then it's definitely not a file."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 231.60000000000002,
+      "end": 233.60000000000002,
+      "text": " So, I hope you'll understand the good things."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 233.60000000000002,
+      "end": 235.60000000000002,
+      "text": " Why do we use semantic tags?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 235.60000000000002,
+      "end": 237.60000000000002,
+      "text": " This is a big advantage for SEO."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 237.60000000000002,
+      "end": 240.0,
+      "text": " So, SEO is not used in SEO,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 240.0,
+      "end": 245.4,
+      "text": " but SEO is used in the optimization of SEO."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 245.4,
+      "end": 246.4,
+      "text": " So, what happens?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 246.4,
+      "end": 249.0,
+      "text": " Basically, you make your website as you're making it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 249.0,
+      "end": 251.20000000000002,
+      "text": " You use some special tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 251.2,
+      "end": 253.39999999999998,
+      "text": " For example, let us make this website."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 253.39999999999998,
+      "end": 255.39999999999998,
+      "text": " Okay, I'll do this image here too."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 255.39999999999998,
+      "end": 257.0,
+      "text": " I'll comment on it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 257.0,
+      "end": 258.4,
+      "text": " I'll do it without any semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 258.4,
+      "end": 259.59999999999997,
+      "text": " I won't comment on it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 259.59999999999997,
+      "end": 261.8,
+      "text": " Basically, I'll make a new one."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 261.8,
+      "end": 263.0,
+      "text": " So, what I'll do?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " First of all, I'll say that this is my website header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 265.0,
+      "end": 266.4,
+      "text": " I've used this header tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 266.4,
+      "end": 267.8,
+      "text": " I'll make a new one inside."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 267.8,
+      "end": 270.8,
+      "text": " I'll make an unordered list inside this."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 270.8,
+      "end": 272.59999999999997,
+      "text": " I'll make an LI inside this."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 272.59999999999997,
+      "end": 273.59999999999997,
+      "text": " And I'll put it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 273.59999999999997,
+      "end": 274.59999999999997,
+      "text": " I'll write it in a home."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 274.59999999999997,
+      "end": 277.2,
+      "text": " And then I'll write it in a lot of ways."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 277.2,
+      "end": 279.59999999999997,
+      "text": " And this is my header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 279.6,
+      "end": 280.8,
+      "text": " So, I'll also make a website."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 280.8,
+      "end": 281.8,
+      "text": " I'll explain it in a bit."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 281.8,
+      "end": 282.8,
+      "text": " This is my header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 282.8,
+      "end": 284.40000000000003,
+      "text": " Home about contact."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 284.40000000000003,
+      "end": 285.8,
+      "text": " I want to write it in a lot of ways."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 285.8,
+      "end": 286.8,
+      "text": " I can write it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 286.8,
+      "end": 288.40000000000003,
+      "text": " So, this is my header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 288.40000000000003,
+      "end": 289.40000000000003,
+      "text": " This is my new one."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 289.40000000000003,
+      "end": 290.40000000000003,
+      "text": " I'll explain it in a bit."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 290.40000000000003,
+      "end": 292.8,
+      "text": " Because I've used header and nav tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 292.8,
+      "end": 294.20000000000005,
+      "text": " I'll write it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 294.20000000000005,
+      "end": 296.20000000000005,
+      "text": " And I'll write it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 296.20000000000005,
+      "end": 297.20000000000005,
+      "text": " Okay?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 297.20000000000005,
+      "end": 298.20000000000005,
+      "text": " So, I've written home."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 298.20000000000005,
+      "end": 299.20000000000005,
+      "text": " I'll write it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 299.20000000000005,
+      "end": 300.20000000000005,
+      "text": " And I'll write it here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 300.20000000000005,
+      "end": 301.20000000000005,
+      "text": " Okay?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 301.20000000000005,
+      "end": 302.20000000000005,
+      "text": " So, I hope you understood."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 302.20000000000005,
+      "end": 304.20000000000005,
+      "text": " Now, I want to make a footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 304.20000000000005,
+      "end": 305.20000000000005,
+      "text": " I want to make a footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 305.20000000000005,
+      "end": 307.20000000000005,
+      "text": " I'll write my main content here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 307.2,
+      "end": 309.4,
+      "text": " And then I'll use the main tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 309.4,
+      "end": 311.4,
+      "text": " And then, my footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 311.4,
+      "end": 313.4,
+      "text": " I'll write in a footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 313.4,
+      "end": 315.4,
+      "text": " Copyright, CWH."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 315.4,
+      "end": 317.4,
+      "text": " And then, I'll write here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 317.4,
+      "end": 319.4,
+      "text": " All rights reserved."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 319.4,
+      "end": 320.4,
+      "text": " Okay?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 320.4,
+      "end": 321.4,
+      "text": " I'll write it in a way."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 321.4,
+      "end": 323.4,
+      "text": " So, here, you see, copyright."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 323.4,
+      "end": 324.4,
+      "text": " All rights reserved."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 324.4,
+      "end": 325.4,
+      "text": " I've written all these here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 325.4,
+      "end": 327.4,
+      "text": " Do I..."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 327.4,
+      "end": 328.4,
+      "text": " Yes."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 328.4,
+      "end": 329.4,
+      "text": " So, I'll cut it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 329.4,
+      "end": 330.4,
+      "text": " I'll cut it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 330.4,
+      "end": 332.4,
+      "text": " I'll put it in a mean content."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 332.4,
+      "end": 333.4,
+      "text": " So, first, I'll hit the header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 333.4,
+      "end": 334.4,
+      "text": " Then, I'll hit the main content."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 334.4,
+      "end": 335.4,
+      "text": " Then, I'll put it in a footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 335.4,
+      "end": 336.4,
+      "text": " As you can see."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 336.79999999999995,
+      "end": 338.59999999999997,
+      "text": " And here, you see, here, this header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 338.59999999999997,
+      "end": 339.59999999999997,
+      "text": " This is my main content."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 339.59999999999997,
+      "end": 340.59999999999997,
+      "text": " This is my footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 340.59999999999997,
+      "end": 342.59999999999997,
+      "text": " So, what I did in one way, I arranged it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 342.59999999999997,
+      "end": 344.59999999999997,
+      "text": " In the same way, you arrange your files."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 344.59999999999997,
+      "end": 346.59999999999997,
+      "text": " In different folders."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 346.59999999999997,
+      "end": 349.0,
+      "text": " I arranged my HTML tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 349.0,
+      "end": 353.2,
+      "text": " So, in the header tag, we understood that it is used to represent the top section of a web page."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 353.2,
+      "end": 354.2,
+      "text": " The header."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 354.2,
+      "end": 357.2,
+      "text": " Then, after that, we'll put the Nav navigation menu in our page."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 357.2,
+      "end": 359.2,
+      "text": " We'll put that nav tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 359.2,
+      "end": 364.4,
+      "text": " Ideally, Article indicates a self-containing piece of content, such as blog posts and news articles."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 364.4,
+      "end": 369.2,
+      "text": " If you add a self-containing piece of content, then you add Article tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 369.2,
+      "end": 370.2,
+      "text": " Section."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 370.2,
+      "end": 372.2,
+      "text": " It represents a thematic grouping."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 372.2,
+      "end": 375.2,
+      "text": " Like, you know, one section of your page, one section of your page,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 375.2,
+      "end": 377.2,
+      "text": " then you'll talk about another section of another section."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 377.2,
+      "end": 382.0,
+      "text": " In other words, if there is something on the side, then you use the side tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 382.0,
+      "end": 387.2,
+      "text": " You see, typically, use for side bars and content that is tangentially related to the main content."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 387.2,
+      "end": 392.2,
+      "text": " Like, what you can do on the side tag, is that you have to put a side note on the author,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 392.2,
+      "end": 395.0,
+      "text": " and then you can put a side text on the blog, which I've written in the side."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 395.0,
+      "end": 398.0,
+      "text": " So, you can put a side text on the author."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " Then, after that, we have a footer tag."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 400.0,
+      "end": 401.0,
+      "text": " I've told you about that."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 401.0,
+      "end": 402.0,
+      "text": " Copyright information."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 402.0,
+      "end": 407.0,
+      "text": " If you want to add all these things, then if you want to add some important links on the website,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " then you can put them in the footer."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 409.0,
+      "end": 410.59999999999997,
+      "text": " Then, figure and pick caption."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 410.59999999999997,
+      "end": 412.59999999999997,
+      "text": " What is the figure and pick caption?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 412.59999999999997,
+      "end": 415.59999999999997,
+      "text": " Sometimes, you use images, diagrams, charts, all these things."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 415.59999999999997,
+      "end": 417.59999999999997,
+      "text": " You can use the figure and pick caption."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 417.59999999999997,
+      "end": 421.59999999999997,
+      "text": " The main content of the main content, like the main content of this speech,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 421.6,
+      "end": 423.40000000000003,
+      "text": " is that we put the main tag in."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 423.40000000000003,
+      "end": 426.8,
+      "text": " If the time tag is used to represent time related information,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 426.8,
+      "end": 431.8,
+      "text": " then you can use the time tag, and you can put some data or anything in it."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 431.8,
+      "end": 434.6,
+      "text": " So, I hope that you understand this."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 434.6,
+      "end": 438.0,
+      "text": " So, this is used to enhance SEO."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 438.0,
+      "end": 440.6,
+      "text": " It is used to improve accessibility."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 440.6,
+      "end": 443.6,
+      "text": " And, if you want to take a decision about our page,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 443.6,
+      "end": 447.0,
+      "text": " let us say, a browser, we have chosen a feature,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " and will read our content aloud."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 449.0,
+      "end": 450.40000000000003,
+      "text": " Okay, as it is in the edge."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 450.4,
+      "end": 452.2,
+      "text": " So, you can decide the browser,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 452.2,
+      "end": 454.0,
+      "text": " and I will read the main content aloud."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " If you want to read this speech,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 456.0,
+      "end": 457.2,
+      "text": " then how will you read it?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 457.2,
+      "end": 459.2,
+      "text": " You will have to read the code, home, code,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 459.2,
+      "end": 462.2,
+      "text": " you will have to read it aloud."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 462.2,
+      "end": 463.79999999999995,
+      "text": " Now, you will have to read the main content,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 463.79999999999995,
+      "end": 465.4,
+      "text": " HTML, semantic tags,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 465.4,
+      "end": 468.4,
+      "text": " HTML5, and the ranges of semantic tags,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 468.4,
+      "end": 471.2,
+      "text": " which were not the first versions of HTML,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 471.2,
+      "end": 472.59999999999997,
+      "text": " but the semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 472.59999999999997,
+      "end": 475.59999999999997,
+      "text": " The semantic tags were introduced by HTML5."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 475.59999999999997,
+      "end": 480.0,
+      "text": " And, HTML5 has the most important reason to produce semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 480.0,
+      "end": 483.8,
+      "text": " So, the browser,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 483.8,
+      "end": 485.8,
+      "text": " or whatever content is being passed,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 485.8,
+      "end": 487.8,
+      "text": " which is seeing our content code,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 487.8,
+      "end": 490.8,
+      "text": " browser, crawler, Google, Bing,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 490.8,
+      "end": 491.8,
+      "text": " search engines,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 491.8,
+      "end": 493.8,
+      "text": " or any preview generator,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 493.8,
+      "end": 496.6,
+      "text": " like Twitter, URL, etc."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 496.6,
+      "end": 502.8,
+      "text": " If you want to understand your content,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 502.8,
+      "end": 505.8,
+      "text": " or if you want to understand your content,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 505.8,
+      "end": 508.0,
+      "text": " then you will use semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 508.0,
+      "end": 510.0,
+      "text": " Here, this image is very interesting,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 510.0,
+      "end": 511.8,
+      "text": " without the semantic tags,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 511.8,
+      "end": 512.8,
+      "text": " if you write in HTML,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 512.8,
+      "end": 514.8,
+      "text": " then you will write the semantic tags."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 514.8,
+      "end": 516.4,
+      "text": " This image you have seen,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 516.4,
+      "end": 518.6,
+      "text": " this header, this nav, this side,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 518.6,
+      "end": 522.2,
+      "text": " how we will look at this CSS in the side,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 522.2,
+      "end": 523.6,
+      "text": " don't be confused."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 523.6,
+      "end": 525.2,
+      "text": " This is not used for styling,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 525.2,
+      "end": 526.6,
+      "text": " because many people are confused"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 526.6,
+      "end": 529.6,
+      "text": " that it will not be used to assign the exact same thing"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 529.6,
+      "end": 531.2,
+      "text": " or not."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 531.2,
+      "end": 534.6,
+      "text": " You will have to style the CSS,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 534.6,
+      "end": 535.6,
+      "text": " but here,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 535.6,
+      "end": 538.2,
+      "text": " you can understand your content,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 538.2,
+      "end": 539.4,
+      "text": " describe,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 539.4,
+      "end": 540.4,
+      "text": " what is the main content,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 540.4,
+      "end": 541.4,
+      "text": " what header is your footer,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 541.4,
+      "end": 543.4,
+      "text": " so, this is why semantic tags are made."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 543.4,
+      "end": 545.2,
+      "text": " So, semantic tags are not used,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 545.2,
+      "end": 546.2,
+      "text": " they are made by semantic tags,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 546.2,
+      "end": 548.0,
+      "text": " they are only for accessibility,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 548.0,
+      "end": 549.2,
+      "text": " and you can understand the image."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 549.2,
+      "end": 550.4,
+      "text": " Now, here are some examples,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 550.4,
+      "end": 551.6,
+      "text": " which you can see."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 551.6,
+      "end": 554.2,
+      "text": " I have given you a header footer tag example,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 554.2,
+      "end": 555.6,
+      "text": " what will happen in the header,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 555.6,
+      "end": 557.6,
+      "text": " or you can see that you will put the navigation bar"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 557.6,
+      "end": 559.4,
+      "text": " in the header,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 559.4,
+      "end": 561.4,
+      "text": " and you will style it with CSS."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 561.4,
+      "end": 564.4,
+      "text": " Now, I will show you a very quick styling,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 564.4,
+      "end": 566.0,
+      "text": " obviously, after styling,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 566.0,
+      "end": 567.0,
+      "text": " you will do it later,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " but many people will do something,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " how will the navigation bar horizontal be?"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " If you want to do navigation bar calls,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " then I will write some CSS here,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " and I will tell you all about CSS work here."
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 577.0,
+      "end": 580.0,
+      "text": " So, you can see, I have given you a display flex,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 580.0,
+      "end": 581.0,
+      "text": " so,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " I am going to show you a very simple video,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " and you can also get the attention,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 585.0,
+      "end": 586.6,
+      "text": " we have not done this,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 586.6,
+      "end": 588.1999999999999,
+      "text": " I will tell you everything,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 588.1999999999999,
+      "end": 590.1999999999999,
+      "text": " and I have written the CSS here,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 590.1999999999999,
+      "end": 591.6,
+      "text": " what do you mean by inspecting,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 591.6,
+      "end": 593.1999999999999,
+      "text": " why I have written,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 593.2,
+      "end": 594.2,
+      "text": " I will tell you, I will download,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 594.2,
+      "end": 595.2,
+      "text": " why I have gone,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 595.2,
+      "end": 597.2,
+      "text": " I will see in this CSS section,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 597.2,
+      "end": 599.2,
+      "text": " if you do not have the playlists,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 599.2,
+      "end": 600.2,
+      "text": " then do it,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 600.2,
+      "end": 601.2,
+      "text": " and give it a bookmark,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 601.2,
+      "end": 602.2,
+      "text": " and click here,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 602.2,
+      "end": 603.2,
+      "text": " and save it,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 603.2,
+      "end": 605.2,
+      "text": " and you are uploading all the codes,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 605.2,
+      "end": 607.2,
+      "text": " so, as you will get all the codes,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 607.2,
+      "end": 609.2,
+      "text": " you will get all the codes,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 609.2,
+      "end": 610.2,
+      "text": " you will get video wise,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 610.2,
+      "end": 612.2,
+      "text": " and if you have not done this,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 612.2,
+      "end": 614.2,
+      "text": " then do like the video,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 614.2,
+      "end": 617.2,
+      "text": " thank you so much guys for watching this video,"
+    },
+    {
+      "number": "11",
+      "title": "Semantic Tags  in HTML",
+      "start": 617.2,
+      "end": 619.2,
+      "text": " and I will see you next time."
+    }
+  ],
+  "text": " What's up guys! We've come to the SIGMA web development course. We've completed 10 videos. So, we've become a part of the consistency of all of them. Today's video we'll see about the semantic tax. Because there are many important things for SEO. And to understand the structure of the overall website, the search engines are very happy to see this structure. That is, if you use the overall SEO website, what are the effects of this text? What's the benefit of this video? Let's go to the video screen and let's roll the intro. So, before the semantic tax, I want to tell you why. You can see that I've made a video called the video 11. And here I've set a video in the polluplete template. I've set a title, set an image and I'm going to preview it. So, this is the image. Let me explain how you'll explain the semantic tax. The semantic tax browsers and web crawlers which you want to understand properly from your website, tell us what your website content is and what kind of stack you have. If you don't use semantic tax in HTML, your work will be done. If you don't use semantic tax, you'll see that your website is not good. You can do a good designing. But, we want to understand how the search engines are being used, about our website and if we'll understand them, we'll understand them and we'll rank them on Google, on the respective search engines. And we want the crawlers to understand our website. And we want to understand all our websites properly. So, some special tags like header, nav, main, article, figure, all these special tags are made in HTML which help you to structure the website. If you have anything in header, then I know that it's header. If you have something in footer, then I'll understand. From here, the website end of the footer has started. It could have been a footer, but not a semantic. If I'm using semantic tax, then I'll use footer tag. Along with that, I'll make navigation again in the span tag. I'll make navigation again in the span tag. I'll make navigation again in the nav tag. So, the differences are very good. Let's understand the search engines, what's the website about. So, I'll show you some semantic tags here. And I hope you understood what's the semantic tags. Now, there are download folders like computer. You'll get a lot of download folders like this. All the files are there. Your computer's 90% of the files are downloaded in the download folder. But we shouldn't do that. Some people go to the side to see the files in the windows folder. Some people keep the system 32 and the files in. So, if you give the files the full computer's file in the folder, then it's definitely not arranged in one way. But if you arrange the folders, then it's a folder in which the files are in. If you want to keep a secret file in the folder, then put a secret file in. If you want to keep a folder in the open disk, then it can be arranged in the file. So, you'll get a change in the image. You've arranged the video. And you've arranged the ebook. So, whenever you go to find it, you'll get it. So, you'll get a lot better understanding of it. The folder structure instead of... Now, if you're using your files, then it's all out the computer. If you're using your files, then it's definitely not a file. So, I hope you'll understand the good things. Why do we use semantic tags? This is a big advantage for SEO. So, SEO is not used in SEO, but SEO is used in the optimization of SEO. So, what happens? Basically, you make your website as you're making it. You use some special tags. For example, let us make this website. Okay, I'll do this image here too. I'll comment on it. I'll do it without any semantic tags. I won't comment on it. Basically, I'll make a new one. So, what I'll do? First of all, I'll say that this is my website header. I've used this header tag. I'll make a new one inside. I'll make an unordered list inside this. I'll make an LI inside this. And I'll put it here. I'll write it in a home. And then I'll write it in a lot of ways. And this is my header. So, I'll also make a website. I'll explain it in a bit. This is my header. Home about contact. I want to write it in a lot of ways. I can write it here. So, this is my header. This is my new one. I'll explain it in a bit. Because I've used header and nav tags. I'll write it here. And I'll write it here. Okay? So, I've written home. I'll write it here. And I'll write it here. Okay? So, I hope you understood. Now, I want to make a footer. I want to make a footer. I'll write my main content here. And then I'll use the main tag. And then, my footer. I'll write in a footer. Copyright, CWH. And then, I'll write here. All rights reserved. Okay? I'll write it in a way. So, here, you see, copyright. All rights reserved. I've written all these here. Do I... Yes. So, I'll cut it. I'll cut it. I'll put it in a mean content. So, first, I'll hit the header. Then, I'll hit the main content. Then, I'll put it in a footer. As you can see. And here, you see, here, this header. This is my main content. This is my footer. So, what I did in one way, I arranged it. In the same way, you arrange your files. In different folders. I arranged my HTML tags. So, in the header tag, we understood that it is used to represent the top section of a web page. The header. Then, after that, we'll put the Nav navigation menu in our page. We'll put that nav tag. Ideally, Article indicates a self-containing piece of content, such as blog posts and news articles. If you add a self-containing piece of content, then you add Article tag. Section. It represents a thematic grouping. Like, you know, one section of your page, one section of your page, then you'll talk about another section of another section. In other words, if there is something on the side, then you use the side tag. You see, typically, use for side bars and content that is tangentially related to the main content. Like, what you can do on the side tag, is that you have to put a side note on the author, and then you can put a side text on the blog, which I've written in the side. So, you can put a side text on the author. Then, after that, we have a footer tag. I've told you about that. Copyright information. If you want to add all these things, then if you want to add some important links on the website, then you can put them in the footer. Then, figure and pick caption. What is the figure and pick caption? Sometimes, you use images, diagrams, charts, all these things. You can use the figure and pick caption. The main content of the main content, like the main content of this speech, is that we put the main tag in. If the time tag is used to represent time related information, then you can use the time tag, and you can put some data or anything in it. So, I hope that you understand this. So, this is used to enhance SEO. It is used to improve accessibility. And, if you want to take a decision about our page, let us say, a browser, we have chosen a feature, and will read our content aloud. Okay, as it is in the edge. So, you can decide the browser, and I will read the main content aloud. If you want to read this speech, then how will you read it? You will have to read the code, home, code, you will have to read it aloud. Now, you will have to read the main content, HTML, semantic tags, HTML5, and the ranges of semantic tags, which were not the first versions of HTML, but the semantic tags. The semantic tags were introduced by HTML5. And, HTML5 has the most important reason to produce semantic tags. So, the browser, or whatever content is being passed, which is seeing our content code, browser, crawler, Google, Bing, search engines, or any preview generator, like Twitter, URL, etc. If you want to understand your content, or if you want to understand your content, then you will use semantic tags. Here, this image is very interesting, without the semantic tags, if you write in HTML, then you will write the semantic tags. This image you have seen, this header, this nav, this side, how we will look at this CSS in the side, don't be confused. This is not used for styling, because many people are confused that it will not be used to assign the exact same thing or not. You will have to style the CSS, but here, you can understand your content, describe, what is the main content, what header is your footer, so, this is why semantic tags are made. So, semantic tags are not used, they are made by semantic tags, they are only for accessibility, and you can understand the image. Now, here are some examples, which you can see. I have given you a header footer tag example, what will happen in the header, or you can see that you will put the navigation bar in the header, and you will style it with CSS. Now, I will show you a very quick styling, obviously, after styling, you will do it later, but many people will do something, how will the navigation bar horizontal be? If you want to do navigation bar calls, then I will write some CSS here, and I will tell you all about CSS work here. So, you can see, I have given you a display flex, so, I am going to show you a very simple video, and you can also get the attention, we have not done this, I will tell you everything, and I have written the CSS here, what do you mean by inspecting, why I have written, I will tell you, I will download, why I have gone, I will see in this CSS section, if you do not have the playlists, then do it, and give it a bookmark, and click here, and save it, and you are uploading all the codes, so, as you will get all the codes, you will get all the codes, you will get video wise, and if you have not done this, then do like the video, thank you so much guys for watching this video, and I will see you next time."
+}

@@ -1,0 +1,5 @@
+audios/*
+Videos_mp4/*
+
+!audios/.gitkeep
+!Videos_mp4/.gitkeep

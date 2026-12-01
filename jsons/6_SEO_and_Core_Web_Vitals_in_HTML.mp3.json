@@ -1,0 +1,2525 @@
+{
+  "chunks": [
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Today in this video we will talk about core webwitals"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 3.0,
+      "end": 5.0,
+      "text": " and why core webwitals are needed"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 5.0,
+      "end": 8.0,
+      "text": " Keep this video like, share and subscribe"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 8.0,
+      "end": 13.0,
+      "text": " The website of your phone is in the iphone, android phone,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 13.0,
+      "end": 16.0,
+      "text": " and all the devices in the front of the phone"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 16.0,
+      "end": 20.0,
+      "text": " Because we have to give good experience to all users"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 20.0,
+      "end": 22.0,
+      "text": " In this video we will also know that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 22.0,
+      "end": 25.0,
+      "text": " there is a hidden tool called lighthouse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 25.0,
+      "end": 28.0,
+      "text": " and you can use it to enhance your website"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 28.0,
+      "end": 31.0,
+      "text": " So write in the comment section, let's go to the signature batch"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 31.0,
+      "end": 33.0,
+      "text": " and enter the computer screen"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 43.0,
+      "end": 46.0,
+      "text": " So guys, I have already created a new folder"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " which is called video6"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 48.0,
+      "end": 50.0,
+      "text": " Video6"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 50.0,
+      "end": 52.0,
+      "text": " and here is video6"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 52.0,
+      "end": 54.0,
+      "text": " I will open the VS code as always"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 55.0,
+      "end": 57.0,
+      "text": " And the thing I am going to tell you today"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 57.0,
+      "end": 59.0,
+      "text": " is that SEO is very important to the aspects"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 59.0,
+      "end": 61.0,
+      "text": " First of all, I will tell you what is SEO"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 61.0,
+      "end": 63.0,
+      "text": " SEO stands for search engine optimization"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 63.0,
+      "end": 66.0,
+      "text": " If you see any website, then it is SEO"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " Amazon.in's example"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 68.0,
+      "end": 69.0,
+      "text": " Many Amazon.in is open"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 69.0,
+      "end": 71.0,
+      "text": " So Amazon.in's chart is that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 71.0,
+      "end": 73.0,
+      "text": " the website is loaded quickly"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 73.0,
+      "end": 76.0,
+      "text": " so that the products in search can be found in the product"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 76.0,
+      "end": 79.0,
+      "text": " Google is a good source of good users"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 79.0,
+      "end": 81.0,
+      "text": " Google is a good source of good users"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 81.0,
+      "end": 83.0,
+      "text": " So Google only wants to show those pages"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 83.0,
+      "end": 84.0,
+      "text": " which will be fast"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 84.0,
+      "end": 86.0,
+      "text": " Information is very good"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 86.0,
+      "end": 87.0,
+      "text": " and with that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " there are some things in them"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " that are good for users"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " For example, there are two pages from the side"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 93.0,
+      "end": 95.0,
+      "text": " One page has been told about my dog food"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 95.0,
+      "end": 98.0,
+      "text": " The other page has also told about the dog food"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " But the page 2 is very low"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 100.0,
+      "end": 103.0,
+      "text": " If it is very low, then Google will give it more preference"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " With that, there are a lot of vital items"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 105.0,
+      "end": 107.0,
+      "text": " which are considered to be a good source"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 107.0,
+      "end": 109.0,
+      "text": " For the first content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " The most important content of the page is that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 111.0,
+      "end": 115.0,
+      "text": " If you have content, then maybe you can also try to run your website without core web vitals"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 115.0,
+      "end": 118.0,
+      "text": " But if you are competing with a such page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 118.0,
+      "end": 119.0,
+      "text": " with the same content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " with almost similar quality content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 121.0,
+      "end": 123.0,
+      "text": " then your core web vitals will be seen"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " and if your core web vitals are true"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " then you will be given preference"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " So your core web vitals are the first"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " of your CLS"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 131.0,
+      "end": 132.0,
+      "text": " You can see this video here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " which I have run from the web.dev website"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " You can see that someone comes to your website"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " and they are trying to cancel the order"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " and the order of the mistake that they have canceled"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " has been visible above"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " and it has shifted the layout"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " and the order is complete, but the user wants to not be complete"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " so he wants to click on it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 148.0,
+      "end": 150.0,
+      "text": " In this way, the user experience is much worse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 150.0,
+      "end": 152.0,
+      "text": " And as you have seen in this video, it should not be like this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " So our CLS should be less than less"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " Now what is the definition of CLS?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " Cumulative layout shift means"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " There are loads of them"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 160.0,
+      "end": 163.0,
+      "text": " You have paid loads and first you have to see the people"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " This was the first one"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " This is the first load, the first part is shifted"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " and the layout shift is not needed"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " If you put the images in the images"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " then the layout shift is not needed"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " The next metric is the LCP"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " and the LCP stands for largest contextual paint"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " This means the user is doing a page view"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " and the biggest element"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " For example, the biggest part of this image"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " is loaded in so many days"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " The whole page is loaded"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " but the biggest element is"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " the most important thing is how many days is loaded"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 191.0,
+      "end": 195.0,
+      "text": " The second thing is that the LCP is code 2.5 seconds"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " The second thing is that the biggest element is loaded in 2.5 seconds"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 197.0,
+      "end": 201.0,
+      "text": " The third metric is the FID"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " The first input delay"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " The first input delay means"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " if any user clicked on an input element"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " or clicked on the button"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " or clicked on an input page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " then the input process is there"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " For example, if you clicked on the button"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " then the button click is processed in a browser"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " and the second thing is that the value of the web and web dev"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " should start in a less than a few minutes"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " So these are the three core web vitals"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " which are very important"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " For you all, let me tell you"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " which are the core web vitals"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " but these three are very important"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " Now I will show you what the lighthouse report is"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " and what the queue generate"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " and how the value of these three core web vitals"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " So I will tell you"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " if you click on the right"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " and you can see"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " this right side is coming"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " then you can click on the right"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " and you can click on the right side"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " and you can click on the right side"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " I prefer to click on the right side"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " to see the lighthouse option"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " You are getting to see the lighthouse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " Basically, you generate a report"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " and you tell that what happens"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " in your HTML page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " For example, if I want to see"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " how my mobile users are looking"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " then I will click on the mobile"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " or I will click on the desktop"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " and I will click on the staff"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " and I will click on the Analyze page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " and I will generate a report"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " for the lighthouse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " You can see that the report is generated"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " in performance, accessibility, best practices,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " SE and PW"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " You can see that there is something"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " in the red"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " You can see that the scope of improvement is in the page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " You can see that you can see"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " the 2.7 seconds pass"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " all the suggestions are given"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " for the lighthouse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " and if you incorporate these suggestions"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " then your website is very big"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " and the user is very good"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " You can see that the image elements"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " do not have explicit width"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " so you should give the width"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " and the image width"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " which we have read in the previous video"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " so that you can"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " reserve in your browser"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " In HTML, you can set the width"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " and it is reserved in this browser"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " Otherwise, if we don't set the height and width"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " then what will happen"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " that the browser will not tell us"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " how much space we need to reserve"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " and how much space we need to reserve"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " So we don't want to use the page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " Loading time shift"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " If we start with shift,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " if we want to click here,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " then we can click here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " and if we want to click here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " and the time we clicked"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " we have loaded the image"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " and it is all set"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " and we click the image"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " and it is called cumulative layout shift"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " This way, shift does not prefer"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " and does not prefer"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " and it is less"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " You can see that the space is less"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " and it is less cumulative layout shift"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " so that our user can get a good experience"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " So here, we get more"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " suggestions and this is for our mobile"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " We can generate desktop report"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " and desktop report will be generated"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " So as you can see, this has"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " been generated by a report"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " in performance 92mA"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " by 100mA"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " and by 75mA"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " and here you can see that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " we have used the scope of improvements"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " so this is a hidden tool"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " which we should use"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " Now I want to tell you about the meta-tax"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " So I will make a new file"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " called index.stml"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " and after making a single file"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " first of all, I want to tell you"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " that title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " If you are reflecting the content of your page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " then this is a good issue"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " When your page is changing"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " then you should reflect the content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " because if you want to go to google"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " then you will get the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " from google index"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " and you can write it in code"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " and you can write it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " and this is the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " and this is the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " and this is the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " and this is the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " and this is the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " and in the title"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " which reflect the content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " then your website will be very good"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " to rank"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " Now I will add content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " and here I will write"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " Harry and then"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " I will write paragraph"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " and here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " Now I have written lawrem45"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " I will unwrap the view"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " 45 is a good issue"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " I have written this in Alc and 4 or 5"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " so I have written 4 or 5"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " I will write 23"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " I will now review it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " I will do an opening browser"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " and see if it is written in the way"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " If I leave it like this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 471.0,
+      "end": 472.84,
+      "text": " then it will not be in practice"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 472.84,
+      "end": 474.84,
+      "text": " then I will write about Harry"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 474.84,
+      "end": 476.84,
+      "text": " and here I will write code"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 476.84,
+      "end": 478.84,
+      "text": " and to do this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 478.84,
+      "end": 480.84,
+      "text": " the title will reflect"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 480.84,
+      "end": 482.84,
+      "text": " So what will be done in this way"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 482.84,
+      "end": 486.84,
+      "text": " that you will get the chances"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 486.84,
+      "end": 488.84,
+      "text": " in google"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 488.84,
+      "end": 490.84,
+      "text": " and I will also select the light of the report"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 490.84,
+      "end": 492.84,
+      "text": " and I will now see what scope of improvement"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 492.84,
+      "end": 494.84,
+      "text": " The light of the report is really big"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 494.84,
+      "end": 496.84,
+      "text": " because it is not something that I should improve"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 496.84,
+      "end": 498.84,
+      "text": " but when I add images"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 498.84,
+      "end": 500.84,
+      "text": " then I will write the way"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 500.84,
+      "end": 502.84,
+      "text": " With that, I will tell you another trick,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 502.84,
+      "end": 504.84,
+      "text": " which you will find in any mobile,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 504.84,
+      "end": 506.84,
+      "text": " how your website looks,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 506.84,
+      "end": 508.84,
+      "text": " or you will find out."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 508.84,
+      "end": 510.84,
+      "text": " So, you will click here,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 510.84,
+      "end": 512.8399999999999,
+      "text": " and you will click on the computer,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 512.8399999999999,
+      "end": 514.8399999999999,
+      "text": " and if you choose a responsive,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 514.8399999999999,
+      "end": 516.8399999999999,
+      "text": " you will see how your website looks in any device."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 516.8399999999999,
+      "end": 518.8399999999999,
+      "text": " So, you will see how your website looks in any device,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 518.8399999999999,
+      "end": 520.8399999999999,
+      "text": " or you will see it here."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 520.8399999999999,
+      "end": 522.8399999999999,
+      "text": " And you will see a specific device,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 522.8399999999999,
+      "end": 524.8399999999999,
+      "text": " which is iPhone 12 Pro."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 524.8399999999999,
+      "end": 526.8399999999999,
+      "text": " Your website is the iPhone 12 Pro,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 526.8399999999999,
+      "end": 528.8399999999999,
+      "text": " which is a bit different from the resolution."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 528.84,
+      "end": 530.84,
+      "text": " But, why not 15, 16, 12 Pro?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 530.84,
+      "end": 532.84,
+      "text": " It means, it is a very big iPhone device."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 532.84,
+      "end": 534.84,
+      "text": " It is a very big device."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 534.84,
+      "end": 536.84,
+      "text": " In such a large device,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 536.84,
+      "end": 538.84,
+      "text": " how will you see your website?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 538.84,
+      "end": 540.84,
+      "text": " You will see it here."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 540.84,
+      "end": 544.84,
+      "text": " Now, you can see how you will see the Surface Pro 7."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 544.84,
+      "end": 546.84,
+      "text": " You can see the phone in Google's phone."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 546.84,
+      "end": 548.84,
+      "text": " You can also find it."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 548.84,
+      "end": 550.84,
+      "text": " And you want to get a general view,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 550.84,
+      "end": 554.84,
+      "text": " you can see the device in any device"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 554.84,
+      "end": 556.84,
+      "text": " in any device,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 556.84,
+      "end": 558.84,
+      "text": " and you need to click on the entire buyers punishment of your entire company."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 558.84,
+      "end": 560.84,
+      "text": " You can also click on this newsletter,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 560.84,
+      "end": 562.84,
+      "text": " which is linked in a source to verify your site."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 562.84,
+      "end": 564.84,
+      "text": " Now click here and click on the next buttons,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 564.84,
+      "end": 568.84,
+      "text": " where the video\u52a0\u521d\u5b97 portfolios"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 568.84,
+      "end": 570.84,
+      "text": " is divided into the details and gender S\u00fcprised."
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 578.84,
+      "end": 580.84,
+      "text": " Now, you click on the mesh architecture,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 580.84,
+      "end": 582.5400000000001,
+      "text": " it says,"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 582.5400000000001,
+      "end": 585.84,
+      "text": " and now you wanted to move to the mesh mechanism-"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 585.84,
+      "end": 588.4,
+      "text": " I know that this is the page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 588.4,
+      "end": 589.24,
+      "text": " This is a page about"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 589.24,
+      "end": 592.88,
+      "text": " This is a page which contains description"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 593.9200000000001,
+      "end": 595.48,
+      "text": " About Harry"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 597.08,
+      "end": 597.58,
+      "text": " Okay"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 597.58,
+      "end": 599.64,
+      "text": " And here you have to write the page content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 599.64,
+      "end": 600.44,
+      "text": " Whatever you want"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 600.44,
+      "end": 602.0400000000001,
+      "text": " As I showed you, you write it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 602.0400000000001,
+      "end": 602.76,
+      "text": " What is SEO?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 602.76,
+      "end": 603.24,
+      "text": " Okay"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 604.12,
+      "end": 604.76,
+      "text": " What is SEO?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 604.76,
+      "end": 605.7800000000001,
+      "text": " You have written it here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 605.7800000000001,
+      "end": 608.0400000000001,
+      "text": " This page has given me the description"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 608.0400000000001,
+      "end": 610.0400000000001,
+      "text": " SEO stands for this and symbol terms"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 610.0400000000001,
+      "end": 611.52,
+      "text": " Now it is not necessary that a search engine"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 611.52,
+      "end": 613.72,
+      "text": " will pass your DESC"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 613.72,
+      "end": 617.1600000000001,
+      "text": " If you like it, then you will keep the DESC here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 617.1600000000001,
+      "end": 620.2,
+      "text": " If you have not added the DESC, then you can generate your content from it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 620.2,
+      "end": 621.2,
+      "text": " The DESC"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 621.2,
+      "end": 622.6800000000001,
+      "text": " So this is the search engine's responsibility"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 622.6800000000001,
+      "end": 623.6800000000001,
+      "text": " What will Bing do?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 623.6800000000001,
+      "end": 624.6800000000001,
+      "text": " What will Google do?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 624.6800000000001,
+      "end": 625.6800000000001,
+      "text": " We don't know"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 625.6800000000001,
+      "end": 628.28,
+      "text": " But from our side, our page should be two-the-point"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 628.28,
+      "end": 631.96,
+      "text": " If we write a blog and we want to write our organically ranker page"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 631.96,
+      "end": 635.2,
+      "text": " So here you can see that I have put the DESC in"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 635.2,
+      "end": 637.2,
+      "text": " A meta keyword was first"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 637.2,
+      "end": 638.8000000000001,
+      "text": " But the meta keyword is"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 639.8000000000001,
+      "end": 641.64,
+      "text": " It is deprecated"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 641.64,
+      "end": 643.8,
+      "text": " The meta keyword is not used yet"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 643.8,
+      "end": 645.64,
+      "text": " The meta keyword is seen in some way"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 645.64,
+      "end": 649.84,
+      "text": " But it is believed that the meta keyword is not ranked in SEO"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 649.84,
+      "end": 651.24,
+      "text": " Because people do more than the views"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 651.24,
+      "end": 653.04,
+      "text": " You have written the page about pets"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 653.04,
+      "end": 654.4399999999999,
+      "text": " And you have written the word SEO"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 654.4399999999999,
+      "end": 657.04,
+      "text": " The meta keyword will be ranked in this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 657.04,
+      "end": 659.52,
+      "text": " I will fix the double quotes in the comments"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 659.52,
+      "end": 663.4399999999999,
+      "text": " If I put the meta keyword here, then the search engine will be considered"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 663.4399999999999,
+      "end": 666.64,
+      "text": " Some search engines say that the meta keyword is not accepted"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 666.64,
+      "end": 668.64,
+      "text": " I will not see your meta keyword"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 668.64,
+      "end": 671.24,
+      "text": " So the meta keyword was first, but it was not yet"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 671.24,
+      "end": 673.24,
+      "text": " So the meta keyword is also passed"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 673.24,
+      "end": 675.24,
+      "text": " And now the same time is coming"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 675.24,
+      "end": 677.24,
+      "text": " So you will understand your content"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 677.24,
+      "end": 679.24,
+      "text": " What is your value of your content?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 679.24,
+      "end": 680.24,
+      "text": " And you will be ranked"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 680.24,
+      "end": 683.24,
+      "text": " If you want to know about the core web vital"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 683.24,
+      "end": 687.24,
+      "text": " For example, if I inspect and go to the lighthouse"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 687.24,
+      "end": 689.24,
+      "text": " And I will put the lighthouse in the desktop"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 689.24,
+      "end": 691.24,
+      "text": " Then some core web vital"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 691.24,
+      "end": 692.24,
+      "text": " Like LCP"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 692.24,
+      "end": 694.24,
+      "text": " Then FCP"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 694.24,
+      "end": 695.24,
+      "text": " First contextual paint"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 695.24,
+      "end": 697.24,
+      "text": " Now you can see that everything is 100%"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 697.24,
+      "end": 700.24,
+      "text": " Here you can see that there is no more content here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 700.24,
+      "end": 702.24,
+      "text": " You can see that there is no content here"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 702.24,
+      "end": 704.24,
+      "text": " You can see that there are pages with the web socket"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 704.24,
+      "end": 706.24,
+      "text": " Cannot enter back forward cache"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 706.24,
+      "end": 708.24,
+      "text": " Because we are using the extension"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 708.24,
+      "end": 710.24,
+      "text": " Live preview"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 710.24,
+      "end": 712.24,
+      "text": " Otherwise this is an accessibility device"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 712.24,
+      "end": 714.24,
+      "text": " Everything is so big, it is a PWA"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 714.24,
+      "end": 716.24,
+      "text": " It is a progressive web app"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 716.24,
+      "end": 718.24,
+      "text": " But you can see that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 718.24,
+      "end": 720.24,
+      "text": " The first contextual paint"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 720.24,
+      "end": 722.24,
+      "text": " Total blocking time, cumulative layout"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 722.24,
+      "end": 723.24,
+      "text": " Speed index"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 723.24,
+      "end": 724.24,
+      "text": " If you want to know about this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 724.24,
+      "end": 726.24,
+      "text": " What is the first contextual paint"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 726.24,
+      "end": 728.24,
+      "text": " The user who is watching"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 728.24,
+      "end": 730.24,
+      "text": " The user who is watching"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 730.24,
+      "end": 732.24,
+      "text": " If you want to see this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 732.24,
+      "end": 734.24,
+      "text": " You can go to the web.dev"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 734.24,
+      "end": 736.24,
+      "text": " web.dev"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 736.24,
+      "end": 738.24,
+      "text": " You can see that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 738.24,
+      "end": 740.24,
+      "text": " You can see that"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 740.24,
+      "end": 742.24,
+      "text": " You can learn about this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 742.24,
+      "end": 744.24,
+      "text": " What is the thing?"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 744.24,
+      "end": 746.24,
+      "text": " You can learn about PWA"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 746.24,
+      "end": 750.24,
+      "text": " Here it is very good and abundant"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 750.24,
+      "end": 754.24,
+      "text": " But we will focus on making HTML, CSS, JavaScript and Websites"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 754.24,
+      "end": 756.24,
+      "text": " I wanted to tell you about this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 756.24,
+      "end": 758.24,
+      "text": " Because of this, I told you about this"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 758.24,
+      "end": 760.24,
+      "text": " If you haven't done the web development series"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 760.24,
+      "end": 762.24,
+      "text": " You can do it"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 762.24,
+      "end": 764.24,
+      "text": " Do access to the playlist"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 764.24,
+      "end": 766.24,
+      "text": " Click the bookmark"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 766.24,
+      "end": 768.24,
+      "text": " And save it on the star"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 768.24,
+      "end": 770.24,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 770.24,
+      "end": 772.24,
+      "text": " And I will see you"
+    },
+    {
+      "number": "6",
+      "title": "SEO and Core Web Vitals in HTML",
+      "start": 772.24,
+      "end": 774.24,
+      "text": " Next time"
+    }
+  ],
+  "text": " Today in this video we will talk about core webwitals and why core webwitals are needed Keep this video like, share and subscribe The website of your phone is in the iphone, android phone, and all the devices in the front of the phone Because we have to give good experience to all users In this video we will also know that there is a hidden tool called lighthouse and you can use it to enhance your website So write in the comment section, let's go to the signature batch and enter the computer screen So guys, I have already created a new folder which is called video6 Video6 and here is video6 I will open the VS code as always And the thing I am going to tell you today is that SEO is very important to the aspects First of all, I will tell you what is SEO SEO stands for search engine optimization If you see any website, then it is SEO Amazon.in's example Many Amazon.in is open So Amazon.in's chart is that the website is loaded quickly so that the products in search can be found in the product Google is a good source of good users Google is a good source of good users So Google only wants to show those pages which will be fast Information is very good and with that there are some things in them that are good for users For example, there are two pages from the side One page has been told about my dog food The other page has also told about the dog food But the page 2 is very low If it is very low, then Google will give it more preference With that, there are a lot of vital items which are considered to be a good source For the first content The most important content of the page is that If you have content, then maybe you can also try to run your website without core web vitals But if you are competing with a such page with the same content with almost similar quality content then your core web vitals will be seen and if your core web vitals are true then you will be given preference So your core web vitals are the first of your CLS You can see this video here which I have run from the web.dev website You can see that someone comes to your website and they are trying to cancel the order and the order of the mistake that they have canceled has been visible above and it has shifted the layout and the order is complete, but the user wants to not be complete so he wants to click on it In this way, the user experience is much worse And as you have seen in this video, it should not be like this So our CLS should be less than less Now what is the definition of CLS? Cumulative layout shift means There are loads of them You have paid loads and first you have to see the people This was the first one This is the first load, the first part is shifted and the layout shift is not needed If you put the images in the images then the layout shift is not needed The next metric is the LCP and the LCP stands for largest contextual paint This means the user is doing a page view and the biggest element For example, the biggest part of this image is loaded in so many days The whole page is loaded but the biggest element is the most important thing is how many days is loaded The second thing is that the LCP is code 2.5 seconds The second thing is that the biggest element is loaded in 2.5 seconds The third metric is the FID The first input delay The first input delay means if any user clicked on an input element or clicked on the button or clicked on an input page then the input process is there For example, if you clicked on the button then the button click is processed in a browser and the second thing is that the value of the web and web dev should start in a less than a few minutes So these are the three core web vitals which are very important For you all, let me tell you which are the core web vitals but these three are very important Now I will show you what the lighthouse report is and what the queue generate and how the value of these three core web vitals So I will tell you if you click on the right and you can see this right side is coming then you can click on the right and you can click on the right side and you can click on the right side I prefer to click on the right side to see the lighthouse option You are getting to see the lighthouse Basically, you generate a report and you tell that what happens in your HTML page For example, if I want to see how my mobile users are looking then I will click on the mobile or I will click on the desktop and I will click on the staff and I will click on the Analyze page and I will generate a report for the lighthouse You can see that the report is generated in performance, accessibility, best practices, SE and PW You can see that there is something in the red You can see that the scope of improvement is in the page You can see that you can see the 2.7 seconds pass all the suggestions are given for the lighthouse and if you incorporate these suggestions then your website is very big and the user is very good You can see that the image elements do not have explicit width so you should give the width and the image width which we have read in the previous video so that you can reserve in your browser In HTML, you can set the width and it is reserved in this browser Otherwise, if we don't set the height and width then what will happen that the browser will not tell us how much space we need to reserve and how much space we need to reserve So we don't want to use the page Loading time shift If we start with shift, if we want to click here, then we can click here and if we want to click here and the time we clicked we have loaded the image and it is all set and we click the image and it is called cumulative layout shift This way, shift does not prefer and does not prefer and it is less You can see that the space is less and it is less cumulative layout shift so that our user can get a good experience So here, we get more suggestions and this is for our mobile We can generate desktop report and desktop report will be generated So as you can see, this has been generated by a report in performance 92mA by 100mA and by 75mA and here you can see that we have used the scope of improvements so this is a hidden tool which we should use Now I want to tell you about the meta-tax So I will make a new file called index.stml and after making a single file first of all, I want to tell you that title If you are reflecting the content of your page then this is a good issue When your page is changing then you should reflect the content because if you want to go to google then you will get the title from google index and you can write it in code and you can write it and this is the title and this is the title and this is the title and this is the title and this is the title and in the title which reflect the content then your website will be very good to rank Now I will add content and here I will write Harry and then I will write paragraph and here Now I have written lawrem45 I will unwrap the view 45 is a good issue I have written this in Alc and 4 or 5 so I have written 4 or 5 I will write 23 I will now review it I will do an opening browser and see if it is written in the way If I leave it like this then it will not be in practice then I will write about Harry and here I will write code and to do this the title will reflect So what will be done in this way that you will get the chances in google and I will also select the light of the report and I will now see what scope of improvement The light of the report is really big because it is not something that I should improve but when I add images then I will write the way With that, I will tell you another trick, which you will find in any mobile, how your website looks, or you will find out. So, you will click here, and you will click on the computer, and if you choose a responsive, you will see how your website looks in any device. So, you will see how your website looks in any device, or you will see it here. And you will see a specific device, which is iPhone 12 Pro. Your website is the iPhone 12 Pro, which is a bit different from the resolution. But, why not 15, 16, 12 Pro? It means, it is a very big iPhone device. It is a very big device. In such a large device, how will you see your website? You will see it here. Now, you can see how you will see the Surface Pro 7. You can see the phone in Google's phone. You can also find it. And you want to get a general view, you can see the device in any device in any device, and you need to click on the entire buyers punishment of your entire company. You can also click on this newsletter, which is linked in a source to verify your site. Now click here and click on the next buttons, where the video\u52a0\u521d\u5b97 portfolios is divided into the details and gender S\u00fcprised. Now, you click on the mesh architecture, it says, and now you wanted to move to the mesh mechanism- I know that this is the page This is a page about This is a page which contains description About Harry Okay And here you have to write the page content Whatever you want As I showed you, you write it What is SEO? Okay What is SEO? You have written it here This page has given me the description SEO stands for this and symbol terms Now it is not necessary that a search engine will pass your DESC If you like it, then you will keep the DESC here If you have not added the DESC, then you can generate your content from it The DESC So this is the search engine's responsibility What will Bing do? What will Google do? We don't know But from our side, our page should be two-the-point If we write a blog and we want to write our organically ranker page So here you can see that I have put the DESC in A meta keyword was first But the meta keyword is It is deprecated The meta keyword is not used yet The meta keyword is seen in some way But it is believed that the meta keyword is not ranked in SEO Because people do more than the views You have written the page about pets And you have written the word SEO The meta keyword will be ranked in this I will fix the double quotes in the comments If I put the meta keyword here, then the search engine will be considered Some search engines say that the meta keyword is not accepted I will not see your meta keyword So the meta keyword was first, but it was not yet So the meta keyword is also passed And now the same time is coming So you will understand your content What is your value of your content? And you will be ranked If you want to know about the core web vital For example, if I inspect and go to the lighthouse And I will put the lighthouse in the desktop Then some core web vital Like LCP Then FCP First contextual paint Now you can see that everything is 100% Here you can see that there is no more content here You can see that there is no content here You can see that there are pages with the web socket Cannot enter back forward cache Because we are using the extension Live preview Otherwise this is an accessibility device Everything is so big, it is a PWA It is a progressive web app But you can see that The first contextual paint Total blocking time, cumulative layout Speed index If you want to know about this What is the first contextual paint The user who is watching The user who is watching If you want to see this You can go to the web.dev web.dev You can see that You can see that You can learn about this What is the thing? You can learn about PWA Here it is very good and abundant But we will focus on making HTML, CSS, JavaScript and Websites I wanted to tell you about this Because of this, I told you about this If you haven't done the web development series You can do it Do access to the playlist Click the bookmark And save it on the star Thank you so much for watching this video And I will see you Next time"
+}

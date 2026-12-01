@@ -1,0 +1,5 @@
+You're looking for information on where CSS is taught in our Sigma web development course.
+
+CSS is covered in video number 14, "Introduction to CSS". If you're interested in learning more about CSS, I recommend checking out that video. The CSS portion starts at around 0:04 seconds into the video (or 257.8 seconds if you'd like to look at the timestamp) and ends at around 0:06 seconds into the video (or 259.32 seconds).
+
+If you'd like to watch the video, you can simply click on the video number (14) in our course materials and start playing from that timestamp. Let me know if you have any other questions or if there's anything else I can help you with!
